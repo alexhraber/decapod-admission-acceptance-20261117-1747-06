@@ -13,6 +13,11 @@
       "id": "signal-red",
       "summary": "Checkpoint the authored contract test on the unchanged handler.",
       "input_digest": "sha256:68c3b104f8aaca8b70b28a3e720d5e2aece4d57f9bb2584f4030292a362bc860"
+    },
+    {
+      "id": "signal-red-custody",
+      "summary": "Use container custody and checkpoint the independent test before integration.",
+      "input_digest": "sha256:02257a9503e708e436391326410079abf7ac912f7a3490f6b2c8c473da734aba"
     }
   ],
   "intents": {
@@ -56,21 +61,21 @@
         {
           "disposition": "updated",
           "path": ".decapod/managed/specs/ARCHITECTURE.md",
-          "reason": "Record the exact public health contract and independent integration boundary.",
+          "reason": "Bind the Health test to the candidate under accepted custody.",
           "reviewed_code_fingerprint": "1d997752ed6c91aa570789f35ae12c70c9c322015397ef669576a57d0d3469c5",
           "spec_material_hash": "0615cc4209dad7b9a6b3311d9c589ba96f9f6eb2c2d79dd2bd5f37ae62e43f09"
         },
         {
           "disposition": "updated",
           "path": ".decapod/managed/specs/INTERFACES.md",
-          "reason": "Record the exact public health contract and independent integration boundary.",
+          "reason": "Bind the Health test to the candidate under accepted custody.",
           "reviewed_code_fingerprint": "1d997752ed6c91aa570789f35ae12c70c9c322015397ef669576a57d0d3469c5",
           "spec_material_hash": "b69fce33eae20b225a085d81eb5f3de27a18c184f10e0f6212592677c03d33bc"
         },
         {
           "disposition": "updated",
           "path": ".decapod/managed/specs/SECURITY.md",
-          "reason": "Record the exact public health contract and independent integration boundary.",
+          "reason": "Bind the Health test to the candidate under accepted custody.",
           "reviewed_code_fingerprint": "1d997752ed6c91aa570789f35ae12c70c9c322015397ef669576a57d0d3469c5",
           "spec_material_hash": "fe96ed479224660cae73712c3ed13af418ed0ad9074dc768fc461f6f1615aee4"
         }
@@ -83,7 +88,7 @@
       ],
       "unknowns": [],
       "unresolved_contradictions": [],
-      "updated_at": "1796045951Z"
+      "updated_at": "1796046772Z"
     },
     "trajectory": {
       "active_boundaries": [

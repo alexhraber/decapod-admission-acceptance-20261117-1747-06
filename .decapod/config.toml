@@ -4,7 +4,7 @@ schema_version = "1.0.0"
 declared_sources = []
 
 [custody]
-isolation = "worktree"
+isolation = "container"
 
 [governance]
 approval_categories = ["destructive_operations"]

@@ -161,3 +161,5 @@ flowchart LR
 - Significant implementation surfaces: `README.md/` (1 files), `app/` (1 files), `package.json/` (1 files)
 - Refreshed from the current codebase by `decapod rpc --op specs.refresh`
 <!-- decapod:codebase-attestation:end -->
+
+The demonstration uses distinct worktrees with container custody enabled. The repository profile executes the node health tests against the clean candidate and records the result for that commit.
