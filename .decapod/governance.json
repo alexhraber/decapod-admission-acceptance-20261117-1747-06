@@ -1,4 +1,145 @@
 {
   "schema_version": "1.0.0",
-  "baseline": {}
+  "baseline": {
+    "accepted_commit": "9bd2d6fb7a31313d782d2afc0dc5f2c44ccca082"
+  },
+  "change": {
+    "id": "change_01M8PAMC1B072PKWF3KEBXNEFT",
+    "base_commit": "9bd2d6fb7a31313d782d2afc0dc5f2c44ccca082",
+    "target_base": "origin/demo/two-agent-film-20261130"
+  },
+  "checkpoints": [
+    {
+      "id": "signal-red",
+      "summary": "Checkpoint the authored contract test on the unchanged handler.",
+      "input_digest": "sha256:68c3b104f8aaca8b70b28a3e720d5e2aece4d57f9bb2584f4030292a362bc860"
+    },
+    {
+      "id": "signal-red-custody",
+      "summary": "Use container custody and checkpoint the independent test before integration.",
+      "input_digest": "sha256:02257a9503e708e436391326410079abf7ac912f7a3490f6b2c8c473da734aba"
+    },
+    {
+      "id": "signal-green",
+      "summary": "Integrate the separately recorded handler patch and prove the exact candidate with the new test.",
+      "input_digest": "sha256:087b3f2080471d8e95b7378686836289a7988871edefb34e6152e19ed6712bf7"
+    }
+  ],
+  "intents": {
+    "intent:change_01M8PAMC1B072PKWF3KEBXNEFT": {
+      "acceptance_criteria": [],
+      "assumptions": [],
+      "boundaries": [
+        "Current claimed task and isolated work branch"
+      ],
+      "constraints": [
+        "root"
+      ],
+      "created_sequence": 1,
+      "id": "intent:change_01M8PAMC1B072PKWF3KEBXNEFT",
+      "instruction_origin": {
+        "source_ref": "caller:unverified"
+      },
+      "out_of_scope": [],
+      "proof_requirements": [],
+      "raw_intent": "Add contract tests for the public health endpoint",
+      "refined_intent": "Add contract tests for the public health endpoint",
+      "status": "refined",
+      "updated_sequence": 3
+    }
+  },
+  "sections": {
+    "plan": {
+      "constraints": {
+        "file_touch_budget": null,
+        "forbidden_paths": []
+      },
+      "deferred_questions": [],
+      "human_questions": [],
+      "intent": "Bind the shared public liveness decision to an independently authored contract test, then prove the combined handler and test commit.",
+      "phases": [],
+      "proof_hooks": [
+        "Red and green Node health tests and exact-head GitHub readback"
+      ],
+      "schema_version": "1.1.0",
+      "spec_reviews": [
+        {
+          "disposition": "updated",
+          "path": ".decapod/managed/specs/ARCHITECTURE.md",
+          "reason": "Review the integrated handler and the independent test on the current candidate.",
+          "reviewed_code_fingerprint": "acbb5915a9d0e26053f3ce53ce77fdda29b1ac95e055dcc9e7438437dd4f2990",
+          "spec_material_hash": "810a1774802107125b3efb3c8d2da25cad1a5e645cd570ac7568847db0019d5b"
+        },
+        {
+          "disposition": "updated",
+          "path": ".decapod/managed/specs/INTERFACES.md",
+          "reason": "Review the integrated handler and the independent test on the current candidate.",
+          "reviewed_code_fingerprint": "acbb5915a9d0e26053f3ce53ce77fdda29b1ac95e055dcc9e7438437dd4f2990",
+          "spec_material_hash": "cf338928c87704ec99e5f96c1593f468429b4e06adcc0c502efe7e37b16131d0"
+        },
+        {
+          "disposition": "updated",
+          "path": ".decapod/managed/specs/SECURITY.md",
+          "reason": "Review the integrated handler and the independent test on the current candidate.",
+          "reviewed_code_fingerprint": "acbb5915a9d0e26053f3ce53ce77fdda29b1ac95e055dcc9e7438437dd4f2990",
+          "spec_material_hash": "fe96ed479224660cae73712c3ed13af418ed0ad9074dc768fc461f6f1615aee4"
+        }
+      ],
+      "state": "APPROVED",
+      "stop_conditions": [],
+      "title": "Executable health contract",
+      "todo_ids": [
+        "feat_01m8pakvazpg9v6c"
+      ],
+      "unknowns": [],
+      "unresolved_contradictions": [],
+      "updated_at": "1796046830Z"
+    },
+    "trajectory": {
+      "active_boundaries": [
+        "Current claimed task and isolated work branch"
+      ],
+      "artifact_hash": "sha256:af35250d9059a29003764801d88b4cefce003cac6ce05a8cd9f1a82aa2f9b0a8",
+      "checks": [],
+      "current_phase": "intent",
+      "custody": {
+        "events": [
+          {
+            "event_id": "event:2",
+            "intent_id": "intent:change_01M8PAMC1B072PKWF3KEBXNEFT",
+            "kind": "created",
+            "sequence": 2
+          },
+          {
+            "event_id": "event:3",
+            "intent_id": "intent:change_01M8PAMC1B072PKWF3KEBXNEFT",
+            "kind": "refined",
+            "sequence": 3
+          }
+        ],
+        "knowledge_candidates": [],
+        "next_sequence": 3,
+        "schema_version": "1.1.0",
+        "trajectories": {}
+      },
+      "declared_commands": [],
+      "destination": "pull request",
+      "evidence": [],
+      "inspected_files": [],
+      "intent_id": "intent:change_01M8PAMC1B072PKWF3KEBXNEFT",
+      "modified_files": [],
+      "next_transitions": [
+        "Refine plan and declare falsifiable checks"
+      ],
+      "repo_scope": [
+        "root"
+      ],
+      "run_id": "branch_01M8PAMC44NE2Y8A08R30X5NVY",
+      "schema_version": "1.1.0",
+      "shortcut_risk_signals": [],
+      "task_id": "feat_01m8pakvazpg9v6c",
+      "tool_calls": [],
+      "unresolved_assumptions": []
+    }
+  }
 }

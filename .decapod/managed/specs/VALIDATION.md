@@ -144,3 +144,22 @@ flowchart LR
 - [ ] Integration tests cover key user flows.
 - [ ] Failure-path tests cover retries/timeouts.
 - [ ] Docs/diagram/changelog updates included.
+
+<!-- decapod:codebase-contract:start -->
+
+## Codebase Contract Snapshot
+
+- CI workflows (0): none detected
+- Integration test targets (0): none detected
+<!-- decapod:codebase-contract:end -->
+
+<!-- decapod:codebase-attestation:start -->
+
+## Codebase Attestation
+
+- Repository signal fingerprint: `acbb5915a9d0e26053f3ce53ce77fdda29b1ac95e055dcc9e7438437dd4f2990`
+- Significant implementation surfaces: `README.md/` (1 files), `app/` (1 files), `package.json/` (1 files)
+- Refreshed from the current codebase by `decapod rpc --op specs.refresh`
+<!-- decapod:codebase-attestation:end -->
+
+The demonstration uses distinct worktrees with container custody enabled. The repository profile executes the node health tests against the clean candidate and records the result for that commit.

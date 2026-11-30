@@ -130,3 +130,25 @@ Do not assume database transactions, automatic retries, or side-effect rollback.
 # Signal architecture
 
 The health handler is a pure function. The tests import it in process. Production endpoints, credentials, and traffic are outside the demo.
+
+<!-- decapod:codebase-contract:start -->
+
+## Codebase Contract Snapshot
+
+- Core modules (0): none detected
+- Plugin/extension modules (0): none detected
+- Build manifests (1): `package.json`
+<!-- decapod:codebase-contract:end -->
+
+<!-- decapod:codebase-attestation:start -->
+
+## Codebase Attestation
+
+- Repository signal fingerprint: `acbb5915a9d0e26053f3ce53ce77fdda29b1ac95e055dcc9e7438437dd4f2990`
+- Significant implementation surfaces: `README.md/` (1 files), `app/` (1 files), `package.json/` (1 files)
+- Refreshed from the current codebase by `decapod rpc --op specs.refresh`
+<!-- decapod:codebase-attestation:end -->
+
+The public health contract test imports the handler directly and checks the project decision about response freshness. The first candidate contains the test alone while the handler change remains in the other worktree.
+
+The integration commit combines the isolated handler patch with the independently authored contract test. The handler prevents caches from reusing a stale health response.

@@ -118,3 +118,21 @@ Describe the security primitives and security controls implemented in this repos
 # Signal boundary
 
 The public liveness response exposes a status and no internal state. Test execution occurs in a fresh isolated worktree.
+
+<!-- decapod:codebase-contract:start -->
+
+## Codebase Contract Snapshot
+
+- Security/policy/auth surfaces (0): none detected
+<!-- decapod:codebase-contract:end -->
+
+<!-- decapod:codebase-attestation:start -->
+
+## Codebase Attestation
+
+- Repository signal fingerprint: `acbb5915a9d0e26053f3ce53ce77fdda29b1ac95e055dcc9e7438437dd4f2990`
+- Significant implementation surfaces: `README.md/` (1 files), `app/` (1 files), `package.json/` (1 files)
+- Refreshed from the current codebase by `decapod rpc --op specs.refresh`
+<!-- decapod:codebase-attestation:end -->
+
+The contract checks that the public response body does not include internal metadata and that a request cannot receive a stale success via a cache.
