@@ -1,4 +1,135 @@
 {
   "schema_version": "1.0.0",
-  "baseline": {}
+  "baseline": {
+    "accepted_commit": "9bd2d6fb7a31313d782d2afc0dc5f2c44ccca082"
+  },
+  "change": {
+    "id": "change_01M8PAMC1B072PKWF3KEBXNEFT",
+    "base_commit": "9bd2d6fb7a31313d782d2afc0dc5f2c44ccca082",
+    "target_base": "origin/demo/two-agent-film-20261130"
+  },
+  "checkpoints": [
+    {
+      "id": "signal-red",
+      "summary": "Checkpoint the authored contract test on the unchanged handler.",
+      "input_digest": "sha256:68c3b104f8aaca8b70b28a3e720d5e2aece4d57f9bb2584f4030292a362bc860"
+    }
+  ],
+  "intents": {
+    "intent:change_01M8PAMC1B072PKWF3KEBXNEFT": {
+      "acceptance_criteria": [],
+      "assumptions": [],
+      "boundaries": [
+        "Current claimed task and isolated work branch"
+      ],
+      "constraints": [
+        "root"
+      ],
+      "created_sequence": 1,
+      "id": "intent:change_01M8PAMC1B072PKWF3KEBXNEFT",
+      "instruction_origin": {
+        "source_ref": "caller:unverified"
+      },
+      "out_of_scope": [],
+      "proof_requirements": [],
+      "raw_intent": "Add contract tests for the public health endpoint",
+      "refined_intent": "Add contract tests for the public health endpoint",
+      "status": "refined",
+      "updated_sequence": 3
+    }
+  },
+  "sections": {
+    "plan": {
+      "constraints": {
+        "file_touch_budget": null,
+        "forbidden_paths": []
+      },
+      "deferred_questions": [],
+      "human_questions": [],
+      "intent": "Bind the shared public liveness decision to an independently authored contract test, then prove the combined handler and test commit.",
+      "phases": [],
+      "proof_hooks": [
+        "Red and green Node health tests and exact-head GitHub readback"
+      ],
+      "schema_version": "1.1.0",
+      "spec_reviews": [
+        {
+          "disposition": "updated",
+          "path": ".decapod/managed/specs/ARCHITECTURE.md",
+          "reason": "Record the exact public health contract and independent integration boundary.",
+          "reviewed_code_fingerprint": "1d997752ed6c91aa570789f35ae12c70c9c322015397ef669576a57d0d3469c5",
+          "spec_material_hash": "0615cc4209dad7b9a6b3311d9c589ba96f9f6eb2c2d79dd2bd5f37ae62e43f09"
+        },
+        {
+          "disposition": "updated",
+          "path": ".decapod/managed/specs/INTERFACES.md",
+          "reason": "Record the exact public health contract and independent integration boundary.",
+          "reviewed_code_fingerprint": "1d997752ed6c91aa570789f35ae12c70c9c322015397ef669576a57d0d3469c5",
+          "spec_material_hash": "b69fce33eae20b225a085d81eb5f3de27a18c184f10e0f6212592677c03d33bc"
+        },
+        {
+          "disposition": "updated",
+          "path": ".decapod/managed/specs/SECURITY.md",
+          "reason": "Record the exact public health contract and independent integration boundary.",
+          "reviewed_code_fingerprint": "1d997752ed6c91aa570789f35ae12c70c9c322015397ef669576a57d0d3469c5",
+          "spec_material_hash": "fe96ed479224660cae73712c3ed13af418ed0ad9074dc768fc461f6f1615aee4"
+        }
+      ],
+      "state": "APPROVED",
+      "stop_conditions": [],
+      "title": "Executable health contract",
+      "todo_ids": [
+        "feat_01m8pakvazpg9v6c"
+      ],
+      "unknowns": [],
+      "unresolved_contradictions": [],
+      "updated_at": "1796045951Z"
+    },
+    "trajectory": {
+      "active_boundaries": [
+        "Current claimed task and isolated work branch"
+      ],
+      "artifact_hash": "sha256:af35250d9059a29003764801d88b4cefce003cac6ce05a8cd9f1a82aa2f9b0a8",
+      "checks": [],
+      "current_phase": "intent",
+      "custody": {
+        "events": [
+          {
+            "event_id": "event:2",
+            "intent_id": "intent:change_01M8PAMC1B072PKWF3KEBXNEFT",
+            "kind": "created",
+            "sequence": 2
+          },
+          {
+            "event_id": "event:3",
+            "intent_id": "intent:change_01M8PAMC1B072PKWF3KEBXNEFT",
+            "kind": "refined",
+            "sequence": 3
+          }
+        ],
+        "knowledge_candidates": [],
+        "next_sequence": 3,
+        "schema_version": "1.1.0",
+        "trajectories": {}
+      },
+      "declared_commands": [],
+      "destination": "pull request",
+      "evidence": [],
+      "inspected_files": [],
+      "intent_id": "intent:change_01M8PAMC1B072PKWF3KEBXNEFT",
+      "modified_files": [],
+      "next_transitions": [
+        "Refine plan and declare falsifiable checks"
+      ],
+      "repo_scope": [
+        "root"
+      ],
+      "run_id": "branch_01M8PAMC44NE2Y8A08R30X5NVY",
+      "schema_version": "1.1.0",
+      "shortcut_risk_signals": [],
+      "task_id": "feat_01m8pakvazpg9v6c",
+      "tool_calls": [],
+      "unresolved_assumptions": []
+    }
+  }
 }

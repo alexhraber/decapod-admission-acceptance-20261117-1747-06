@@ -134,3 +134,19 @@ Use `structlog` (or stdlib logging JSON formatter) with request_id, task_id, and
 - [ ] Auth/authz tests pass.
 - [ ] Dependency vulnerability scan reviewed.
 - [ ] No unresolved critical/high security findings.
+
+<!-- decapod:codebase-contract:start -->
+
+## Codebase Contract Snapshot
+
+- Operational/deployment/workflow surfaces (0): none detected
+<!-- decapod:codebase-contract:end -->
+
+<!-- decapod:codebase-attestation:start -->
+
+## Codebase Attestation
+
+- Repository signal fingerprint: `1d997752ed6c91aa570789f35ae12c70c9c322015397ef669576a57d0d3469c5`
+- Significant implementation surfaces: `README.md/` (1 files), `app/` (1 files), `package.json/` (1 files)
+- Refreshed from the current codebase by `decapod rpc --op specs.refresh`
+<!-- decapod:codebase-attestation:end -->

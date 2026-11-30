@@ -109,3 +109,22 @@ class ApiError(Exception):
 # Signal interfaces
 
 `health()` returns a status code, headers and a JSON-encoded body. The public liveness body has the single field `status`.
+
+<!-- decapod:codebase-contract:start -->
+
+## Codebase Contract Snapshot
+
+- CLI/RPC/protocol surfaces (0): none detected
+- Manifest authority path: `.decapod/managed/.manifest.json`
+<!-- decapod:codebase-contract:end -->
+
+<!-- decapod:codebase-attestation:start -->
+
+## Codebase Attestation
+
+- Repository signal fingerprint: `1d997752ed6c91aa570789f35ae12c70c9c322015397ef669576a57d0d3469c5`
+- Significant implementation surfaces: `README.md/` (1 files), `app/` (1 files), `package.json/` (1 files)
+- Refreshed from the current codebase by `decapod rpc --op specs.refresh`
+<!-- decapod:codebase-attestation:end -->
+
+The public response is HTTP 200 with JSON content and a single liveness field. A freshness test requires the cache-control header decided in project knowledge.

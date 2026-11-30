@@ -133,3 +133,20 @@ flowchart LR
 # Signal demo
 
 Signal is an isolated demonstration repository. `app/health.cjs` implements the service's public JSON health check. `test/health.test.cjs` checks its response. The repository uses Node's local test runner on a committed candidate before publishing a change.
+
+<!-- decapod:codebase-contract:start -->
+
+## Codebase Contract Snapshot
+
+- Tracked significant codebase files: 3 across `README.md/` (1), `app/` (1), `package.json/` (1)
+- Core modules: 0 | Workflows: 0 | Integration targets: 0
+<!-- decapod:codebase-contract:end -->
+
+<!-- decapod:codebase-attestation:start -->
+
+## Codebase Attestation
+
+- Repository signal fingerprint: `1d997752ed6c91aa570789f35ae12c70c9c322015397ef669576a57d0d3469c5`
+- Significant implementation surfaces: `README.md/` (1 files), `app/` (1 files), `package.json/` (1 files)
+- Refreshed from the current codebase by `decapod rpc --op specs.refresh`
+<!-- decapod:codebase-attestation:end -->
