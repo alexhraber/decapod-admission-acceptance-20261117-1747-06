@@ -1,0 +1,66 @@
+schema_version = "1.0.0"
+
+[context]
+declared_sources = []
+
+[custody]
+isolation = "worktree"
+
+[governance]
+approval_categories = ["destructive_operations"]
+protected_paths = []
+
+[init]
+ci = false
+diagram_style = "ascii"
+entrypoints = [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "GEMINI.md",
+    "CODEX.md",
+]
+readme_badge = true
+specs = true
+
+[proof]
+validation_buildkite_preflights = false
+
+[[proof.commands]]
+args = ["--test"]
+command = "node"
+description = "Guided init proof command 1"
+name = "health"
+required = true
+
+[repo]
+architecture_direction = "Architecture is not established by repository shape; inspect entrypoints, components, and their interactions."
+backend = "local"
+base_branch = "demo/two-agent-film-20261130"
+container_workspaces = true
+done_criteria = "Decapod validate passes, required tests pass, and promotion-relevant artifacts are present."
+external_tracker = false
+primary_languages = ["python"]
+product_name = "Signal"
+product_summary = "A tiny health endpoint and its handler tests."
+product_type = "service_or_library"
+
+[tracker]
+provider = "decapod"
+
+[proof.repository_contract]
+source_coverage = []
+reviewed_commands_digest = "sha256:0045beb7070cacec74ff512b4f48c2033ca1738e64aa39ad5eaa3bef4bf8f9b8"
+
+[proof.repository_contract.executions.health]
+directory = "."
+program = "/opt/homebrew/Cellar/node/26.11.1/bin/node"
+timeout_seconds = 30
+
+[proof.repository_contract.executions.health.environment]
+
+[proof.repository_contract.executions.health.toolchain_files]
+node = "/opt/homebrew/Cellar/node/26.11.1/bin/node"
+
+[proof.required_profile]
+id = "repo.pr-readiness.v1"
+reviewed_sources_digest = "sha256:167dd86c31d32d110633f00dc7693bccdcccbd45c82d3f4112b9b5457ccc249c"
